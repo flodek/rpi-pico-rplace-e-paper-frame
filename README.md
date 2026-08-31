@@ -1,3 +1,5 @@
+
+
 # Raspberry Pi Pico r/Place e-paper frame
 A digital frame powered by the Raspberry Pi Pico, displays a piece of [Reddit's r/place](https://www.reddit.com/r/place/) canvas at a random position.
 
@@ -59,4 +61,4 @@ Amend ```main.py``` with your WiFi SSID and password, update the server-side URL
 
 ![demo](https://github.com/flodek/rpi-pico-rplace-e-paper-frame/blob/main/IMG_8252.png?raw=true)
 
-![demo](https://github.com/flodek/rpi-pico-rplace-e-link-frame/blob/main/demo.gif?raw=true)
+![demo](https://github.com/flodek/rpi-pico-rplace-e-paper-frame/blob/main/demo.gif?raw=true)
